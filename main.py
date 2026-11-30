@@ -6,4 +6,7 @@ import logging
 if __name__ == "__main__":
     log = logging.getLogger(__name__)
     log.info('hello')
-
+    
+    log.info("Environment variables:")
+    for key, value in os.environ.items():
+        log.info(f"{key}: {value}")
